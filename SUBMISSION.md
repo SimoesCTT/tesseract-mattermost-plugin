@@ -2,12 +2,11 @@
 
 Mattermost web Marketplace requirements (docs.mattermost.com/developers/integrate/marketplace-submissions):
 
-- [ ] **Testable link**: GitHub repo `SimoesCTT/tesseract-mattermost-plugin` with release bundle
-      `dist/com.simoesctt.tesseract.tar.gz` attached. *(Repo not created yet — Americo to approve push.)*
+- [x] **Testable link**: GitHub repo `SimoesCTT/tesseract-mattermost-plugin` with release bundle
+      `dist/com.simoesctt.tesseract.tar.gz` attached. Repo live: https://github.com/SimoesCTT/tesseract-mattermost-plugin · Release: https://github.com/SimoesCTT/tesseract-mattermost-plugin/releases/tag/v0.1.0
 - [x] **Documentation**: README.md in repo (install, configure, commands, honest scope).
-- [ ] **Screenshots**: capture from a live Mattermost after installing the bundle.
-      *(Not faked; pending install on Americo's instance.)*
-- [ ] **Public issue tracker**: GitHub Issues on the repo above (enabled by default).
+- [ ] **Screenshots**: plugins installed, enabled and smoke-tested on Americo's Mattermost instance 2026-12-22; screenshots not yet captured.
+- [x] **Public issue tracker**: GitHub Issues on the repo above (enabled by default).
 - [x] **Icon**: `assets/icon.png` 512×512 (<5 MB) + `assets/icon.svg` for in-product marketplace.
 - [ ] **Submission form**: fill the Mattermost marketplace form with the fields below.
 
@@ -18,7 +17,7 @@ Mattermost web Marketplace requirements (docs.mattermost.com/developers/integrat
 - **Short description**: Offline SQL injection pattern analysis for pasted SQL and URL query strings. Never fetches URLs.
 - **Long description**: Offline injection-pattern triage for incident channels; no scanning, no fetching. Server-only Go plugin; slash command
   `/tesseract`; no external services or telemetry. Source-available licence.
-- **Repository / download**: https://github.com/SimoesCTT/tesseract-mattermost-plugin (TBD)
+- **Repository / download**: https://github.com/SimoesCTT/tesseract-mattermost-plugin 
 - **Support**: https://github.com/SimoesCTT/tesseract-mattermost-plugin/issues · amexsimoes@gmail.com
 - **Maintainer**: A. Simões (SimoesCTT)
 
