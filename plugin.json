@@ -1,0 +1,21 @@
+{
+  "id": "com.simoesctt.tesseract",
+  "name": "Tesseract",
+  "description": "Offline SQL injection pattern analysis for pasted SQL and URL query strings. Never fetches URLs.",
+  "homepage_url": "https://github.com/SimoesCTT/tesseract-mattermost-plugin",
+  "support_url": "https://github.com/SimoesCTT/tesseract-mattermost-plugin/issues",
+  "icon_path": "assets/icon.svg",
+  "version": "0.1.0",
+  "min_server_version": "9.0.0",
+  "server": {
+    "executables": {
+      "linux-amd64": "server/plugin-linux-amd64",
+      "linux-arm64": "server/plugin-linux-arm64"
+    }
+  },
+  "settings_schema": {
+    "header": "Tesseract settings. Changes apply without restart.",
+    "footer": "By SimoesCTT. Support: amexsimoes@gmail.com",
+    "settings": []
+  }
+}
