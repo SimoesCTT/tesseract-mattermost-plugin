@@ -36,6 +36,13 @@ or scanning tool. It is a triage aid, not proof of exploitability: a finding
 means "this looks like injection syntax", and a clean result does not prove a
 query is safe. Parameterised queries remain the fix.
 
+## Original package
+
+This plugin is offline in-chat triage. The original full product is
+[Tesseract CTT](https://github.com/SimoesCTT/Tesseract-CTT-Rust) — evidence-driven
+SQL-injection verification for authorised targets. Ready-to-use Linux build:
+[Buy on Payhip](https://payhip.com/b/25RIu).
+
 ## Build from source
 
 ```
